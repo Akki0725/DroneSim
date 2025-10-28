@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.0",
+  "Category": "Games",
+  "Description": "Simple Drone Simulator in Unreal Engine 5",
+  "Modules": [
+    { "Name": "DroneSim", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}
